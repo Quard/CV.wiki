@@ -13,4 +13,5 @@
 There are two workflows for GitHub Actions:
 
 **First** - to build CV in PDF and upload to releases on pull into master branch
+
 **Second** - to build CV in PDF and upload to test artifacts for future check which works only for pull requests 
